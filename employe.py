@@ -4,3 +4,4 @@ age=int(input("enter the age:"))
 salary=int(input("enter the salary:"))
 
 print("Name:",name ,"emp_id:",emp_id,"age:",age,"salary:",salary)
+print("Name:",name)
